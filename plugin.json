@@ -1,0 +1,15 @@
+{
+  "name": "fleet",
+  "displayName": "Fleet",
+  "version": "1.0.0",
+  "description": "Turn one request into a coordinated fleet of AI agents. /fleet-develop plans the team, briefs owners, verifies in two passes, and ships lean, slop-free code.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Fleet Contributors"
+  },
+  "suggestedPrompts": [
+    "/fleet-develop a zero-dependency notes app with tests",
+    "/fleet-develop add a settings page with light and dark themes",
+    "Audit this repo for bloat and slop using Fleet rules"
+  ]
+}
